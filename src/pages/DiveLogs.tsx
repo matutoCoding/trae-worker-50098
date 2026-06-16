@@ -1439,7 +1439,13 @@ function DiveStatsTab() {
     const year = 2026;
     const months = ['1月', '2月', '3月', '4月', '5月', '6月'];
     const weeks: string[][] = [];
-    const diveDateSet = new Set(diveLogs.filter((d) => d.date.startsWith('2026')).map((d) => d.date));
+    
+    const diveCountByDate: Record<string, number> = {};
+    diveLogs
+      .filter(d => d.date.startsWith('2026'))
+      .forEach(d => {
+        diveCountByDate[d.date] = (diveCountByDate[d.date] || 0) + 1;
+      });
 
     for (let m = 0; m < 6; m++) {
       const monthStart = new Date(year, m, 1);
@@ -1449,11 +1455,13 @@ function DiveStatsTab() {
       let week = '';
       for (let i = 0; i < startPad; i++) week += ',';
       for (let d = 1; d <= monthEnd.getDate(); d++) {
-        const dt = new Date(year, m, d);
         const iso = `${year}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
-        const count = diveDateSet.has(iso) ? Math.ceil(Math.random() * 3) : 0;
+        const count = diveCountByDate[iso] || 0;
         week += `${d}:${count},`;
-        if (dt.getDay() === 6) { monthWeeks.push(week.slice(0, -1)); week = ''; }
+        if (new Date(year, m, d).getDay() === 6) { 
+          monthWeeks.push(week.slice(0, -1)); 
+          week = ''; 
+        }
       }
       if (week) monthWeeks.push(week.slice(0, -1));
       weeks.push(monthWeeks);
@@ -1461,7 +1469,7 @@ function DiveStatsTab() {
     return { weeks, monthLabels: months };
   }
 
-  const heatmapData = buildHeatmap();
+  const heatmapData = useMemo(() => buildHeatmap(), [diveLogs]);
   const heatColorFor = (c: number) =>
     c === 0 ? 'bg-gray-100' :
     c === 1 ? 'bg-oceanBlue/30' :

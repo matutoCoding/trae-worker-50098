@@ -25,7 +25,7 @@ import {
   AlertTriangle,
   XCircle,
 } from 'lucide-react';
-import { members, certificates, type Member as MockMember, type DiverLevel } from '../data/mockData';
+import { members, certificates, diveLogs, type Member as MockMember, type DiverLevel } from '../data/mockData';
 
 type Gender = '男' | '女';
 type MemberStatus = '活跃' | '休眠' | '暂停';
@@ -171,6 +171,33 @@ export default function Members() {
 
   const memberCerts = detailMember ? getMemberCerts(detailMember.id) : [];
   const timeline = detailMember ? generateLevelTimeline(detailMember) : [];
+
+  const memberDiveStats = useMemo(() => {
+    if (!detailMember) return null;
+    
+    const memberLogs = diveLogs.filter(d => d.memberId === detailMember.id);
+    const thisYearLogs = memberLogs.filter(d => d.date.startsWith('2026'));
+    
+    const buddySet = new Set<string>();
+    memberLogs.forEach(log => {
+      if (log.buddyName) buddySet.add(log.buddyName);
+      if (log.guideName) buddySet.add(log.guideName);
+    });
+    
+    return {
+      totalDives: detailMember.totalDives,
+      thisYearDives: thisYearLogs.length,
+      avgMonthly: Math.max(1, Math.round(memberLogs.length / 18)),
+      uniqueBuddies: buddySet.size,
+    };
+  }, [detailMember]);
+
+  const displayStats = memberDiveStats || {
+    totalDives: detailMember?.totalDives || 0,
+    thisYearDives: 0,
+    avgMonthly: 0,
+    uniqueBuddies: 0,
+  };
 
   return (
     <div className="space-y-6 animate-fade-in">
@@ -841,7 +868,7 @@ export default function Members() {
                     </div>
                     <div className="mt-2 flex items-end gap-1">
                       <span className="text-3xl font-bold text-emerald-600">
-                        {Math.floor(detailMember.totalDives * 0.35)}
+                        {displayStats.thisYearDives}
                       </span>
                       <span className="mb-1 text-xs text-gray-400">次</span>
                     </div>
@@ -853,7 +880,7 @@ export default function Members() {
                     </div>
                     <div className="mt-2 flex items-end gap-1">
                       <span className="text-3xl font-bold text-purple-600">
-                        {Math.max(1, Math.floor(detailMember.totalDives / 18))}
+                        {displayStats.avgMonthly}
                       </span>
                       <span className="mb-1 text-xs text-gray-400">次</span>
                     </div>
@@ -865,7 +892,7 @@ export default function Members() {
                     </div>
                     <div className="mt-2 flex items-end gap-1">
                       <span className="text-3xl font-bold text-amber-600">
-                        {Math.floor(detailMember.totalDives * 0.12)}
+                        {displayStats.uniqueBuddies}
                       </span>
                       <span className="mb-1 text-xs text-gray-400">人</span>
                     </div>

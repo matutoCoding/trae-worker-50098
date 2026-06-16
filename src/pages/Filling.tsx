@@ -131,6 +131,116 @@ const todayRecords: FillingRecordItem[] = [
   { id: 'F010', tankNo: 'SCU-2199', medium: '三混气', startPressure: 25, endPressure: 190, workingPressure: 200, temperature: 24, duration: '26分40秒', operator: '陈操作员', status: 'passed', time: '14:50' },
 ];
 
+const weekRecords: FillingRecordItem[] = [
+  { id: 'W101', tankNo: 'SCU-2045', medium: '压缩空气', startPressure: 50, endPressure: 200, workingPressure: 200, temperature: 25, duration: '17分30秒', operator: '陈操作员', member: '张明', trip: '西沙6.15', status: 'passed', time: '6/11 08:20' },
+  { id: 'W102', tankNo: 'SCU-1987', medium: '高氧32', startPressure: 40, endPressure: 210, workingPressure: 232, temperature: 26, duration: '20分15秒', operator: '李操作员', member: '王芳', status: 'passed', time: '6/11 09:10' },
+  { id: 'W103', tankNo: 'SCU-2103', medium: '压缩空气', startPressure: 30, endPressure: 195, workingPressure: 200, temperature: 27, duration: '19分45秒', operator: '王操作员', status: 'passed', time: '6/11 10:05' },
+  { id: 'W104', tankNo: 'SCU-1876', medium: '高氧36', startPressure: 60, endPressure: 220, workingPressure: 232, temperature: 24, duration: '22分10秒', operator: '陈操作员', member: '李伟', trip: '薄荷岛6.20', status: 'passed', time: '6/11 13:30' },
+  { id: 'W105', tankNo: 'SCU-2012', medium: '压缩空气', startPressure: 20, endPressure: 200, workingPressure: 200, temperature: 28, duration: '18分50秒', operator: '李操作员', member: '赵强', status: 'abnormal', abnormalType: '温度异常', time: '6/11 15:00' },
+  { id: 'W201', tankNo: 'SCU-2201', medium: '纯氧', startPressure: 35, endPressure: 150, workingPressure: 150, temperature: 23, duration: '15分20秒', operator: '王操作员', status: 'passed', time: '6/12 08:05' },
+  { id: 'W202', tankNo: 'SCU-1955', medium: '高氧32', startPressure: 55, endPressure: 232, workingPressure: 232, temperature: 26, duration: '21分05秒', operator: '张操作员', member: '刘洋', trip: '帕劳6.25', status: 'passed', time: '6/12 09:25' },
+  { id: 'W203', tankNo: 'SCU-2158', medium: '压缩空气', startPressure: 45, endPressure: 200, workingPressure: 200, temperature: 27, duration: '19分30秒', operator: '陈操作员', member: '孙丽', status: 'passed', time: '6/12 10:40' },
+  { id: 'W204', tankNo: 'SCU-2088', medium: '高氧36', startPressure: 25, endPressure: 240, workingPressure: 232, temperature: 25, duration: '23分15秒', operator: '刘操作员', member: '周杰', status: 'abnormal', abnormalType: '压力异常', time: '6/12 13:55' },
+  { id: 'W205', tankNo: 'SCU-2199', medium: '三混气', startPressure: 35, endPressure: 190, workingPressure: 200, temperature: 24, duration: '25分40秒', operator: '李操作员', status: 'passed', time: '6/12 15:20' },
+  { id: 'W301', tankNo: 'SCU-2045', medium: '压缩空气', startPressure: 40, endPressure: 200, workingPressure: 200, temperature: 26, duration: '18分10秒', operator: '陈操作员', member: '吴明', trip: '三亚7.01', status: 'passed', time: '6/13 08:30' },
+  { id: 'W302', tankNo: 'SCU-1987', medium: '高氧32', startPressure: 50, endPressure: 210, workingPressure: 232, temperature: 27, duration: '20分35秒', operator: '王操作员', member: '郑华', status: 'passed', time: '6/13 09:45' },
+  { id: 'W303', tankNo: 'SCU-2103', medium: '三混气', startPressure: 45, endPressure: 185, workingPressure: 200, temperature: 28, duration: '24分50秒', operator: '张操作员', member: '黄强', status: 'passed', time: '6/13 11:00' },
+  { id: 'W304', tankNo: 'SCU-1876', medium: '高氧36', startPressure: 30, endPressure: 225, workingPressure: 232, temperature: 25, duration: '22分20秒', operator: '陈操作员', member: '林芳', status: 'passed', time: '6/13 14:15' },
+  { id: 'W305', tankNo: 'SCU-2012', medium: '压缩空气', startPressure: 35, endPressure: 198, workingPressure: 200, temperature: 29, duration: '17分45秒', operator: '李操作员', member: '徐静', status: 'passed', time: '6/13 15:35' },
+  { id: 'W401', tankNo: 'SCU-2201', medium: '纯氧', startPressure: 45, endPressure: 150, workingPressure: 150, temperature: 23, duration: '14分50秒', operator: '刘操作员', status: 'passed', time: '6/14 08:10' },
+  { id: 'W402', tankNo: 'SCU-1955', medium: '高氧32', startPressure: 25, endPressure: 232, workingPressure: 232, temperature: 26, duration: '20分15秒', operator: '王操作员', member: '杨勇', trip: '薄荷岛6.20', status: 'passed', time: '6/14 09:30' },
+  { id: 'W403', tankNo: 'SCU-2158', medium: '压缩空气', startPressure: 55, endPressure: 200, workingPressure: 200, temperature: 27, duration: '18分40秒', operator: '张操作员', member: '陈丽', status: 'passed', time: '6/14 10:50' },
+  { id: 'W404', tankNo: 'SCU-2088', medium: '高氧36', startPressure: 40, endPressure: 235, workingPressure: 232, temperature: 25, duration: '21分30秒', operator: '陈操作员', member: '赵军', status: 'abnormal', abnormalType: '压力异常', time: '6/14 14:05' },
+  { id: 'W405', tankNo: 'SCU-2199', medium: '压缩空气', startPressure: 30, endPressure: 195, workingPressure: 200, temperature: 28, duration: '19分15秒', operator: '李操作员', member: '孙伟', status: 'passed', time: '6/14 15:25' },
+  { id: 'W501', tankNo: 'SCU-2045', medium: '压缩空气', startPressure: 50, endPressure: 200, workingPressure: 200, temperature: 26, duration: '17分50秒', operator: '陈操作员', member: '周明', status: 'passed', time: '6/15 08:25' },
+  { id: 'W502', tankNo: 'SCU-1987', medium: '三混气', startPressure: 35, endPressure: 188, workingPressure: 200, temperature: 27, duration: '25分30秒', operator: '刘操作员', member: '吴芳', trip: '帕劳6.25', status: 'passed', time: '6/15 09:40' },
+  { id: 'W503', tankNo: 'SCU-2103', medium: '高氧32', startPressure: 45, endPressure: 215, workingPressure: 232, temperature: 25, duration: '21分10秒', operator: '张操作员', member: '郑强', status: 'passed', time: '6/15 10:55' },
+  { id: 'W504', tankNo: 'SCU-1876', medium: '高氧36', startPressure: 25, endPressure: 228, workingPressure: 232, temperature: 24, duration: '22分45秒', operator: '王操作员', member: '黄丽', status: 'passed', time: '6/15 14:20' },
+  { id: 'W505', tankNo: 'SCU-2012', medium: '压缩空气', startPressure: 40, endPressure: 200, workingPressure: 200, temperature: 30, duration: '18分20秒', operator: '李操作员', member: '林静', status: 'abnormal', abnormalType: '温度异常', time: '6/15 15:40' },
+  { id: 'W601', tankNo: 'SCU-2201', medium: '纯氧', startPressure: 30, endPressure: 148, workingPressure: 150, temperature: 23, duration: '15分10秒', operator: '刘操作员', status: 'passed', time: '6/16 08:15' },
+  { id: 'W602', tankNo: 'SCU-1955', medium: '高氧32', startPressure: 45, endPressure: 230, workingPressure: 232, temperature: 26, duration: '19分45秒', operator: '陈操作员', member: '杨勇', status: 'passed', time: '6/16 09:35' },
+  { id: 'W603', tankNo: 'SCU-2158', medium: '压缩空气', startPressure: 35, endPressure: 198, workingPressure: 200, temperature: 27, duration: '18分30秒', operator: '张操作员', member: '马明', trip: '三亚7.01', status: 'passed', time: '6/16 10:50' },
+  { id: 'W604', tankNo: 'SCU-2088', medium: '高氧36', startPressure: 50, endPressure: 232, workingPressure: 232, temperature: 25, duration: '20分55秒', operator: '王操作员', member: '朱芳', status: 'passed', time: '6/16 14:10' },
+  { id: 'W605', tankNo: 'SCU-2199', medium: '三混气', startPressure: 40, endPressure: 192, workingPressure: 200, temperature: 24, duration: '24分20秒', operator: '李操作员', member: '胡强', status: 'passed', time: '6/16 15:30' },
+];
+const fullWeekRecords = [...weekRecords, ...todayRecords];
+
+const monthRecords: FillingRecordItem[] = (() => {
+  const records: FillingRecordItem[] = [];
+  const media: FillingMediumType[] = ['压缩空气', '高氧32', '高氧36', '三混气', '纯氧'];
+  const operators = ['陈操作员', '李操作员', '王操作员', '张操作员', '刘操作员'];
+  const members = ['张明', '王芳', '李伟', '赵强', '刘洋', '孙丽', '周杰', '吴明', '郑华', '黄强', '林芳', '徐静', '杨勇', '陈丽', '赵军'];
+  const tanks = ['SCU-2045', 'SCU-1987', 'SCU-2103', 'SCU-1876', 'SCU-2012', 'SCU-2201', 'SCU-1955', 'SCU-2158', 'SCU-2088', 'SCU-2199'];
+  const trips = ['薄荷岛6.20', '帕劳6.25', '三亚7.01', '西沙6.15', ''];
+  
+  let idCounter = 1000;
+  for (let day = 19; day <= 31; day++) {
+    for (let i = 0; i < 3; i++) {
+      const medium = media[Math.floor(Math.random() * media.length)];
+      const tankNo = tanks[Math.floor(Math.random() * tanks.length)];
+      const operator = operators[Math.floor(Math.random() * operators.length)];
+      const member = Math.random() > 0.3 ? members[Math.floor(Math.random() * members.length)] : undefined;
+      const trip = Math.random() > 0.6 ? trips[Math.floor(Math.random() * trips.length)] : undefined;
+      const status = Math.random() > 0.9 ? 'abnormal' : 'passed';
+      const startPressure = 10 + Math.floor(Math.random() * 50);
+      const endPressure = medium === '纯氧' ? 150 : medium === '三混气' ? 180 + Math.floor(Math.random() * 20) : 200 + Math.floor(Math.random() * 40);
+      const temperature = 22 + Math.floor(Math.random() * 10);
+      const duration = `${14 + Math.floor(Math.random() * 14)}分${Math.floor(Math.random() * 60)}秒`;
+      const abnormalTypes = ['压力异常', '温度异常', '气瓶过期'];
+      
+      records.push({
+        id: `M${idCounter++}`,
+        tankNo,
+        medium,
+        startPressure,
+        endPressure,
+        workingPressure: medium === '纯氧' ? 150 : medium === '三混气' ? 200 : 232,
+        temperature,
+        duration,
+        operator,
+        ...(member && { member }),
+        ...(trip && { trip }),
+        status,
+        ...(status === 'abnormal' && { abnormalType: abnormalTypes[Math.floor(Math.random() * abnormalTypes.length)] }),
+        time: `5/${day} ${String(8 + Math.floor(Math.random() * 8)).padStart(2, '0')}:${String(Math.floor(Math.random() * 60)).padStart(2, '0')}`,
+      });
+    }
+  }
+  for (let day = 1; day <= 10; day++) {
+    for (let i = 0; i < 3; i++) {
+      const medium = media[Math.floor(Math.random() * media.length)];
+      const tankNo = tanks[Math.floor(Math.random() * tanks.length)];
+      const operator = operators[Math.floor(Math.random() * operators.length)];
+      const member = Math.random() > 0.3 ? members[Math.floor(Math.random() * members.length)] : undefined;
+      const trip = Math.random() > 0.6 ? trips[Math.floor(Math.random() * trips.length)] : undefined;
+      const status = Math.random() > 0.9 ? 'abnormal' : 'passed';
+      const startPressure = 10 + Math.floor(Math.random() * 50);
+      const endPressure = medium === '纯氧' ? 150 : medium === '三混气' ? 180 + Math.floor(Math.random() * 20) : 200 + Math.floor(Math.random() * 40);
+      const temperature = 22 + Math.floor(Math.random() * 10);
+      const duration = `${14 + Math.floor(Math.random() * 14)}分${Math.floor(Math.random() * 60)}秒`;
+      const abnormalTypes = ['压力异常', '温度异常', '气瓶过期'];
+      
+      records.push({
+        id: `M${idCounter++}`,
+        tankNo,
+        medium,
+        startPressure,
+        endPressure,
+        workingPressure: medium === '纯氧' ? 150 : medium === '三混气' ? 200 : 232,
+        temperature,
+        duration,
+        operator,
+        ...(member && { member }),
+        ...(trip && { trip }),
+        status,
+        ...(status === 'abnormal' && { abnormalType: abnormalTypes[Math.floor(Math.random() * abnormalTypes.length)] }),
+        time: `6/${day} ${String(8 + Math.floor(Math.random() * 8)).padStart(2, '0')}:${String(Math.floor(Math.random() * 60)).padStart(2, '0')}`,
+      });
+    }
+  }
+  return [...records, ...fullWeekRecords];
+})();
+
 const tanks: TankItem[] = [
   { id: 'T001', tankNo: 'SCU-2045', capacity: 12, material: '钢', workingPressure: 200, fillCount: 156, lastFillTime: '今天 08:15', hydroTestStatus: '正常', visualInspection: '良好', currentPressure: 200, fillHistory: [8, 12, 10, 14, 15, 11, 9] },
   { id: 'T002', tankNo: 'SCU-1987', capacity: 12, material: '铝', workingPressure: 232, fillCount: 203, lastFillTime: '今天 08:45', hydroTestStatus: '正常', visualInspection: '良好', currentPressure: 210, fillHistory: [10, 11, 13, 9, 12, 14, 10] },
@@ -278,18 +388,31 @@ export default function Filling() {
   const mediumOptions: (FillingMediumType | '全部')[] = ['全部', '压缩空气', '高氧32', '高氧36', '三混气', '纯氧'];
   const operatorOptions = ['全部', '陈操作员', '李操作员', '王操作员', '张操作员', '刘操作员'];
 
+  const getRecordsByDateRange = () => {
+    switch (dateRange) {
+      case 'today': return todayRecords;
+      case 'week': return fullWeekRecords;
+      case 'month': return monthRecords;
+      default: return todayRecords;
+    }
+  };
+
   const filteredRecords = useMemo(() => {
-    return todayRecords.filter((r) => {
+    const sourceRecords = getRecordsByDateRange();
+    return sourceRecords.filter((r) => {
       const matchMedium = mediumFilter === '全部' || r.medium === mediumFilter;
       const matchTank = tankSearch === '' || r.tankNo.toLowerCase().includes(tankSearch.toLowerCase());
       const matchOperator = operatorFilter === '全部' || r.operator === operatorFilter;
       return matchMedium && matchTank && matchOperator;
     });
-  }, [mediumFilter, tankSearch, operatorFilter]);
+  }, [dateRange, mediumFilter, tankSearch, operatorFilter]);
 
-  const todayFillCount = todayRecords.length;
-  const todayAbnormal = todayRecords.filter((r) => r.status === 'abnormal').length;
-  const todayAvgPressure = Math.round(todayRecords.reduce((s, r) => s + r.endPressure, 0) / todayRecords.length);
+  const currentRecords = getRecordsByDateRange();
+  const periodFillCount = currentRecords.length;
+  const periodAbnormal = currentRecords.filter((r) => r.status === 'abnormal').length;
+  const periodAvgPressure = periodFillCount > 0 
+    ? Math.round(currentRecords.reduce((s, r) => s + r.endPressure, 0) / periodFillCount)
+    : 0;
 
   const mediumDistData = {
     labels: ['压缩空气', '高氧32', '高氧36', '三混气', '纯氧'],
@@ -338,7 +461,7 @@ export default function Filling() {
     datasets: [
       {
         label: '充装次数',
-        data: [28, 35, 32, 40, 38, 33, todayFillCount],
+        data: [28, 35, 32, 40, 38, 33, periodFillCount],
         backgroundColor: (ctx: any) => {
           const chart = ctx.chart;
           const { ctx: c, chartArea } = chart;
@@ -462,10 +585,10 @@ export default function Filling() {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         <TopStatCard
           title="今日充装"
-          value={String(todayFillCount)}
+          value={String(periodFillCount)}
           unit="次"
           change={12.5}
-          trendData={[18, 22, 25, 28, 30, 35, todayFillCount]}
+          trendData={[18, 22, 25, 28, 30, 35, periodFillCount]}
           color={oceanBlue}
           icon={<Cylinder size={24} />}
           iconBg="bg-blue-50"
@@ -527,7 +650,7 @@ export default function Filling() {
                 <Cylinder size={20} className="text-blue-200" />
                 <span className="text-sm text-blue-100">今日充装次数</span>
               </div>
-              <div className="text-3xl font-bold">{todayFillCount} <span className="text-base text-blue-200 font-normal">次</span></div>
+              <div className="text-3xl font-bold">{periodFillCount} <span className="text-base text-blue-200 font-normal">次</span></div>
               <div className="mt-2 text-xs text-blue-200">较昨日 +4 次</div>
             </div>
             <div className="card p-4">
@@ -535,19 +658,19 @@ export default function Filling() {
                 <Gauge size={20} className="text-oceanBlue" />
                 <span className="text-sm text-gray-500">平均结束压力</span>
               </div>
-              <div className="text-3xl font-bold text-deepBlue">{todayAvgPressure} <span className="text-base text-gray-400 font-normal">bar</span></div>
+              <div className="text-3xl font-bold text-deepBlue">{periodAvgPressure} <span className="text-base text-gray-400 font-normal">bar</span></div>
               <div className="mt-2 h-2 bg-gray-100 rounded-full overflow-hidden">
-                <div className="h-full bg-gradient-to-r from-oceanBlue to-teal" style={{ width: `${(todayAvgPressure / 250) * 100}%` }} />
+                <div className="h-full bg-gradient-to-r from-oceanBlue to-teal" style={{ width: `${(periodAvgPressure / 250) * 100}%` }} />
               </div>
             </div>
             <div className="card p-4">
               <div className="flex items-center gap-3 mb-2">
-                <AlertTriangle size={20} className={todayAbnormal > 0 ? 'text-warning' : 'text-success'} />
+                <AlertTriangle size={20} className={periodAbnormal > 0 ? 'text-warning' : 'text-success'} />
                 <span className="text-sm text-gray-500">异常记录</span>
               </div>
-              <div className={`text-3xl font-bold ${todayAbnormal > 0 ? 'text-warning' : 'text-success'}`}>{todayAbnormal} <span className="text-base text-gray-400 font-normal">条</span></div>
+              <div className={`text-3xl font-bold ${periodAbnormal > 0 ? 'text-warning' : 'text-success'}`}>{periodAbnormal} <span className="text-base text-gray-400 font-normal">条</span></div>
               <div className="mt-2 text-xs text-gray-500">
-                {todayAbnormal > 0 ? '请及时处理异常记录' : '运行状态良好'}
+                {periodAbnormal > 0 ? '请及时处理异常记录' : '运行状态良好'}
               </div>
             </div>
           </div>
@@ -886,7 +1009,7 @@ export default function Filling() {
               <div className="mt-4 pt-4 border-t border-gray-100 grid grid-cols-3 gap-4">
                 <div>
                   <p className="text-xs text-gray-500 mb-1">7天累计</p>
-                  <p className="text-xl font-bold text-oceanBlue">{28 + 35 + 32 + 40 + 38 + 33 + todayFillCount} <span className="text-sm font-normal text-gray-400">次</span></p>
+                  <p className="text-xl font-bold text-oceanBlue">{28 + 35 + 32 + 40 + 38 + 33 + periodFillCount} <span className="text-sm font-normal text-gray-400">次</span></p>
                 </div>
                 <div>
                   <p className="text-xs text-gray-500 mb-1">日均充装</p>
